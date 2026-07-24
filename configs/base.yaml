@@ -1,0 +1,40 @@
+
+# Standard PPO
+gamma: 0.99
+gae_lambda: 0.95
+clip_eps: 0.2
+value_coef: 0.5
+max_grad_norm: 10.0
+
+# PPO additions
+normalize_advantage: true
+clip_value_loss: false
+normalize_obs: true
+normalize_reward: false 
+clip_obs: 10.0
+clip_reward: 10.0
+
+# Optimization
+minibatch_size: 4096
+update_epochs: 10
+num_envs: 1024
+rollout_length: 32
+
+# NN
+hidden_sizes: [256, 256]
+value_hidden_sizes: [256, 256]
+activation: tanh
+
+episode_length: 1000 # 10s
+
+# logging / checkpoints / videos
+wandb_project: panda-reach-ppo
+wandb_mode: online
+checkpoint_dir: checkpoints
+checkpoint_every_steps: 250000
+record_video: true
+video_every_steps: 250000
+num_video_episodes: 3
+video_dir: videos
+video_width: 480
+video_height: 360

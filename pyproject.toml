@@ -1,0 +1,17 @@
+[project]
+name = "carpole-ppo"
+version = "0.1.0"
+description = "JAX implementation of PPO on MuJoCo Cartpole Balance and Swing-Up tasks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flax>=0.12.8",
+    "jax>=0.11.0",
+    "mujoco>=3.10.0",
+    "mujoco-mjx>=3.10.0",
+    "optax>=0.2.8",
+    "playground>=0.2.0",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0",
+    "wandb>=0.28.1",
+]

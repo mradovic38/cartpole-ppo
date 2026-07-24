@@ -1,0 +1,16 @@
+env_name: CartpoleSwingup
+reward_mode: swingup
+curriculum: true # random start angle -> gives balance experience
+
+# consecutive-hold bonus (to prevent spinning)
+hold_bonus_weight: 4.0
+hold_cos_threshold: 0.95
+hold_streak_target: 50
+
+success_reward_threshold: 0.98 # within ~16 deg counts as upright
+
+learning_rate: 0.001
+entropy_coef: 0.01
+anneal_lr: true
+
+total_env_steps: 3000000

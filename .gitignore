@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Training outputs
+videos/
+checkpoints/
+old/
+wandb/
+*.mp4
+*.pkl
+
+report/
+
+.DS_Store
